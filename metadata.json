@@ -1,0 +1,6 @@
+{
+  "name": "Factory Reallocation & Shipping Optimization System",
+  "description": "Decision intelligence and predictive modeling system for optimizing product assignments, logistics, and shipping efficiency at Nassau Candy Distributor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
